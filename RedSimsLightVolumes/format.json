@@ -1,11 +1,11 @@
 {
     "_id": 268,
     "name": "LightVolumesUdon",
-    "modversion": "1.0.2",
+    "modversion": "1.0.3",
     "gameversion": "2026r181",
     "loaderversion": "0.7.2",
     "modtype": "Mod",
-    "author": "REDSIM, TikkaQrow",
+    "author": "REDSIM, TikkaQrow, NotAKidoS",
     "description": "Whitelist for REDSIM's VRCLightVolumes, Light Volumes is an optimized nextgen voxel based light probes replacement and analytic lighting solution for VR. Currently supports VRCLV 2.0.0",
     "searchtags": [
         "Volume",
@@ -19,8 +19,8 @@
     "requirements": [
         ""
     ],
-    "downloadlink": "https://github.com/TikkaQrow/TikkaCVRMods/releases/download/v1.0.2/red.sim.LightVolumesUdon.dll",
+    "downloadlink": "https://github.com/TikkaQrow/TikkaCVRMods/releases/download/v1.0.3/red.sim.LightVolumesUdon.dll",
     "sourcelink": "https://github.com/TikkaQrow/TikkaCVRMods/tree/master/RedSimsLightVolumes",
-    "changelog": "Added support for 2026r181",
+    "changelog": "Updated To new API for U6",
     "embedcolor": "#ff6fff"
 }

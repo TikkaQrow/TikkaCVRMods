@@ -1,4 +1,5 @@
-﻿using ABI_RC.Core.Util.AssetFiltering;
+﻿//using ABI_RC.Core.Util.AssetFiltering;
+using ABI_RC.Core.Util.ContentFiltering;
 using MelonLoader;
 using System;
 using System.Collections.Generic;
@@ -35,14 +36,17 @@ namespace red.sim.LightVolumesUdon
             //    var whitelistDict = (Dictionary<string, HashSet<Type>>)whitelistField.GetValue(null);
 
             //    if (whitelistDict.TryGetValue("VolumetricFogAndMist", out HashSet<Type> volumetricFogSet))
-            if (WorldFilter.Whitelist.TryGetValue("VolumetricFogAndMist", out var volumetricFogSet))
+            //if (WorldFilter.Whitelist.TryGetValue("VolumetricFogAndMist", out var volumetricFogSet))
+
+            if (Enum.TryParse<AllowedIn>("Worlds", out var allowedIn))
             {
-                    foreach (Type type in typesToAdd)
-                    {
-                        volumetricFogSet.Add(type);
-                    }
-                    //Rainbow Logs make the console a happier place <3
-                    MelonLogger.Msg(System.ConsoleColor.Yellow, "░█▀▀░█░█░█▀▄░█░░░█░█░░░█▀█░█▀█░█");
+                foreach (var t in typesToAdd)
+                {
+                    //volumetricFogSet.Add(type);
+                    ContentProfiles.Allow(t, allowedIn);
+                }
+                //Rainbow Logs make the console a happier place <3
+                MelonLogger.Msg(System.ConsoleColor.Yellow, "░█▀▀░█░█░█▀▄░█░░░█░█░░░█▀█░█▀█░█");
                     MelonLogger.Msg(System.ConsoleColor.Cyan, "░█░░░▀▄▀░█▀▄░█░░░▀▄▀░░░█░█░█░█░▀");
                     MelonLogger.Msg(System.ConsoleColor.Magenta, "░▀▀▀░░▀░░▀░▀░▀▀▀░░▀░░░░▀▀▀░▀░▀░▀");
 
@@ -53,12 +57,11 @@ namespace red.sim.LightVolumesUdon
                     //MelonLogger.Msg(System.ConsoleColor.Blue,    "███████╗██║████████║██║  ██║   ██║   ██╗ ");
                     //MelonLogger.Msg(System.ConsoleColor.Magenta, "╚══════╝╚═╝╚═══════╝╚═╝  ╚═╝   ╚═╝   ╚═╝");
                     //MelonLogger.Msg(System.ConsoleColor.DarkMagenta, "LET THERE BE LIGHT!");
-                }
-                else
-                {
-                    MelonLogger.Error("It's broken. Guess you'll have sit in the dark. Buried in FogAndMist");
-                }
-            }
+             }
+             else
+             {
+                    MelonLogger.Error("CVRLV is broken...");
+             }
         }
     }
-//}
+}

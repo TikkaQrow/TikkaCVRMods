@@ -26,8 +26,8 @@
 		  <HintPath>..\..\..\..\..\SteamLibrary\steamapps\common\ChilloutVR\MelonLoader\net35\0Harmony.dll</HintPath>
 		<Private>False</Private><Private>False</Private></Reference>
 		<Reference Include="Assembly-CSharp">
-		  <HintPath>..\..\..\..\..\PlasticVCS\Tikkas Projects\Mods\LightVolumeMod Tikka\.ManagedLibs\Assembly-CSharp.dll</HintPath>
-		<Private>False</Private><Private>False</Private></Reference>
+		  <HintPath>..\..\..\..\..\SteamLibrary\steamapps\common\ChilloutVR\ChilloutVR_Data\Managed\Assembly-CSharp.dll</HintPath>
+		</Reference>
 		<Reference Include="MelonLoader">
 		  <HintPath>..\..\..\..\..\SteamLibrary\steamapps\common\ChilloutVR\MelonLoader\net35\MelonLoader.dll</HintPath>
 		<Private>False</Private><Private>False</Private></Reference>
