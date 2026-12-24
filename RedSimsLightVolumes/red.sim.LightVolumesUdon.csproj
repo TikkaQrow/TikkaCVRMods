@@ -5,7 +5,7 @@
 	<TargetFramework>.NETFramework,Version=v4.8</TargetFramework>
 	<AssemblyName>red.sim.LightVolumesUdon</AssemblyName>
 	<CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
-    <Version>$(VersionPrefix)1.0.1</Version>
+    <Version>$(VersionPrefix)1.0.3</Version>
     <Description>"Whitelist for REDSIM's VRCLightVolumes, Light Volumes is an optimized nextgen voxel based light probes replacement and analytic lighting solution for VR."</Description>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageReleaseNotes>Currently supports VRCLV 2.0.0</PackageReleaseNotes>

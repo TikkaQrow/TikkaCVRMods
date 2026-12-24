@@ -27,6 +27,6 @@ namespace red.sim.LightVolumesUdon.Properties
     internal static class AssemblyInfoParams
     {
         public const string Version = "1.0.3";
-        public const string Author = "REDSIM , TikkaQrow, NotAKidoS";
+        public const string Author = "REDSIM , TikkaQrow";
     }
 }

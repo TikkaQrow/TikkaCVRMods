@@ -2,10 +2,10 @@
     "_id": 268,
     "name": "LightVolumesUdon",
     "modversion": "1.0.3",
-    "gameversion": "2026r181",
+    "gameversion": "2026.5.1",
     "loaderversion": "0.7.2",
     "modtype": "Mod",
-    "author": "REDSIM, TikkaQrow, NotAKidoS",
+    "author": "REDSIM, TikkaQrow",
     "description": "Whitelist for REDSIM's VRCLightVolumes, Light Volumes is an optimized nextgen voxel based light probes replacement and analytic lighting solution for VR. Currently supports VRCLV 2.0.0",
     "searchtags": [
         "Volume",
